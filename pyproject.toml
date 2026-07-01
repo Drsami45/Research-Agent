@@ -1,0 +1,18 @@
+[project]
+name = "research-agent"
+version = "0.1.0"
+description = "AI Research Agent that collects and summarizes information using LangGraph, LangChain, Groq and Google Gemini"
+requires-python = ">=3.10"
+dependencies = [
+    "langchain>=0.3.0",
+    "langgraph>=0.2.0",
+    "langchain-groq>=0.2.0",
+    "langchain-google-genai>=2.0.0",
+    "ddgs>=1.0.0",
+    "streamlit>=1.38.0",
+    "python-dotenv>=1.0.0",
+    "pydantic>=2.0.0",
+]
+
+[tool.uv]
+package = false
