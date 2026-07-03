@@ -21,12 +21,12 @@ research-agent/
 ├── .gitignore
 ├── README.md                    # this file
 └── src/
-    └── research_agent/
-        ├── __init__.py
-        ├── config.py             # loads API keys, builds the chosen LLM
-        ├── tools.py               # the free DuckDuckGo web-search tool
-        ├── graph.py               # the LangGraph agent (plan → search → summarize)
-        └── app.py                 # Streamlit interactive UI
+    |
+    ├── __init__.py
+    ├── config.py             # loads API keys, builds the chosen LLM
+    ├── tools.py               # the free DuckDuckGo web-search tool
+    ├── graph.py               # the LangGraph agent (plan → search → summarize)
+    └── app.py                 # Streamlit interactive UI
 ```
 
 **Why it's organized this way:** each file has exactly one job, so you can
